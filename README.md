@@ -1,1 +1,1 @@
-# GURRENLAGGEN-Ethiopian-Farmer-s-App
+# EthioFarm
